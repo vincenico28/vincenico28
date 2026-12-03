@@ -259,8 +259,6 @@ export const developer = {
 
 <div align="center">
 
-<img height="172em" src="https://github-readme-stats.vercel.app/api?username=vincenico28&show_icons=true&theme=transparent&title_color=24D9C7&icon_color=22C55E&text_color=E2E8F0&border_color=1E293B&bg_color=0F172A&hide_border=false" alt="GitHub Stats" />
-<img height="172em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vincenico28&layout=compact&theme=transparent&title_color=24D9C7&text_color=E2E8F0&border_color=1E293B&bg_color=0F172A&hide_border=false" alt="Top Languages" />
 
 <br />
 
